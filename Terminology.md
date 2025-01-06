@@ -35,4 +35,4 @@ A Subregistry meeting ALL of the following constraints:
 2. Implemented as a smart contract exposing the same interface as the Registry;
 3. Used as part of the source of truth for a CCIP-Read Gateway Server for ENSIP-10 (wildcard resolution) powered subnames.
 
-A specific implementation of a Shadow Registry includes the implementation of base.eth subnames on Base.
+A specific implementation of a Shadow Registry can be found in [this contract](https://github.com/base-org/basenames/blob/v1.0.4/src/L2/Registry.sol) storing a subset of the state of base.eth subnames on Base.
