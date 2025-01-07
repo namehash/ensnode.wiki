@@ -26,7 +26,7 @@ This server is running [Graph Node version 0.33.0](https://github.com/graphproto
 
 # NameHash Labs Hosted ENS Subgraphs
 
-Our Graph Node instance is currently indexing two variations of the ENS Subgraph. The live status can be monitored with [this query](http://graphnode.namehashlabs.org:8030/graphql/playground?query=%7B%0A%20%20indexingStatuses%20%7B%0A%20%20%20%20subgraph%0A%20%20%20%20health%0A%20%20%20%20historyBlocks%0A%20%20%20%20paused%0A%20%20%20%20synced%0A%20%20%20%20chains%20%7B%0A%20%20%20%20%20%20network%0A%20%20%20%20%20%20chainHeadBlock%20%7B%0A%20%20%20%20%20%20%20%20number%0A%20%20%20%20%20%20%7D%0A%20%20%20%20%20%20latestBlock%20%7B%0A%20%20%20%20%20%20%20%20number%0A%20%20%20%20%20%20%7D%0A%20%20%20%20%7D%0A%20%20%7D%0A%7D).
+Our Graph Node instance is currently indexing two variations of the ENS Subgraph. The live status can be monitored with [the indexing status API endpoint](http://graphnode.namehashlabs.org:8030/graphql/playground?query=%7B%0A%20%20indexingStatuses%20%7B%0A%20%20%20%20subgraph%0A%20%20%20%20health%0A%20%20%20%20historyBlocks%0A%20%20%20%20paused%0A%20%20%20%20synced%0A%20%20%20%20chains%20%7B%0A%20%20%20%20%20%20network%0A%20%20%20%20%20%20chainHeadBlock%20%7B%0A%20%20%20%20%20%20%20%20number%0A%20%20%20%20%20%20%7D%0A%20%20%20%20%20%20latestBlock%20%7B%0A%20%20%20%20%20%20%20%20number%0A%20%20%20%20%20%20%7D%0A%20%20%20%20%7D%0A%20%20%7D%0A%7D).
 1. (OLD) Subgraph Id: QmZaaikhjGyyRoZ8pmLa7Kb6qEHocGmpAHy2FtRNzyRjsj
    * This is an older version of the ENS Subgraph, published [Jan 08, 2024](https://github.com/graphprotocol/ens-subgraph/commit/c68a889e0bcdc6d45033778faef19b3efe3d15fe).
    * As of the time of writing this wiki page, the indexing of this subgraph is fully synced with the latest block on mainnet.
