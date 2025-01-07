@@ -24,28 +24,7 @@ These Subgraph Ids are understood to be distinct from the "official" hosted ENS 
 
 This server is running Graph Node version XXX. This is not the latest version, but it is understood that version updates have no impact on the  data being indexed.
 
-The following GraphQL query can be sent to the Graph Node instance linked above to check the live indexing status of these subgraphs:
-
-```
-{
-  indexingStatuses {
-    subgraph
-    health
-    historyBlocks
-    paused
-    synced
-    chains {
-      network
-      chainHeadBlock {
-        number
-      }
-      latestBlock {
-        number
-      }
-    }
-  }
-}
-```
+[This query](http://prod-appli-y5h8alo7ts7p-1240096476.us-east-1.elb.amazonaws.com:8030/graphql/playground?query=%7B%0A%20%20indexingStatuses%20%7B%0A%20%20%20%20subgraph%0A%20%20%20%20health%0A%20%20%20%20historyBlocks%0A%20%20%20%20paused%0A%20%20%20%20synced%0A%20%20%20%20chains%20%7B%0A%20%20%20%20%20%20network%0A%20%20%20%20%20%20chainHeadBlock%20%7B%0A%20%20%20%20%20%20%20%20number%0A%20%20%20%20%20%20%7D%0A%20%20%20%20%20%20latestBlock%20%7B%0A%20%20%20%20%20%20%20%20number%0A%20%20%20%20%20%20%7D%0A%20%20%20%20%7D%0A%20%20%7D%0A%7D) can be sent to the Graph Node instance linked above to check the live indexing status of each subgraphs.
 
 ## Querying the new ENS subgraph
 
