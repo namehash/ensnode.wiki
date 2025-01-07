@@ -13,11 +13,11 @@ NameHash Labs is operating their own [Graph Node](https://thegraph.com/docs/en/i
 
 This Graph Node instance is currently indexing two variations of the ENS Subgraph:
 1. (OLD) Subgraph Id: QmZaaikhjGyyRoZ8pmLa7Kb6qEHocGmpAHy2FtRNzyRjsj
-   * This is an older version of the ENS Subgraph, associated with the following commit on MMM, DD, YYYY: XXX
+   * This is an older version of the ENS Subgraph, published MMM, DD, YYYY.
    * As of the time of writing this wiki page, the indexing of this subgraph is fully synced with the latest block on mainnet.
 2. (NEW) Subgraph Id: QmVsj1tYQ84DZH3NHAbZKjQ5agQ5Gt6VusUBf67CU32FWP
    * As of the time of writing this wiki page:
-     * This is the latest version of the ENS Subgraph, associated with the following commit on Feb 14, 2024: https://github.com/ensdomains/ens-subgraph/commit/c8447914e8743671fb4b20cffe5a0a97020b3cee
+     * This is the latest version of the ENS Subgraph, published [Feb 14, 2024](https://github.com/ensdomains/ens-subgraph/commit/c8447914e8743671fb4b20cffe5a0a97020b3cee).
      * The subgraph is NOT fully synced with the latest block on mainnet.
 
 These Subgraph Ids are understood to be distinct from the "official" hosted ENS subgraph because they are associated with our own hosted Graph Node instance that is not participating in The Graph's distributed network of indexers.
