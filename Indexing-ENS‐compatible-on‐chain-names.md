@@ -19,7 +19,7 @@ Web Clients which want to access the ENS Subgraph can easily do it with [the ens
 
 # Other ENS-compatible protocols
 
-The canonical ENS protocol has been originally deployed on the Ethereum Mainnet. [There are plans](https://x.com/ensdomains/status/1869020192388616497) to scale the protocol with its own layer-2 chain, called the Namechain.
+The canonical ENS protocol has been originally deployed on the Ethereum Mainnet. [There are plans](https://x.com/ensdomains/status/1869020192388616497) to scale the protocol with its own layer-2 chain, called Namechain.
 
 Some members of the ENS community have started building their own [ENS subname systems on top of the CCIP-read protocol](https://docs.ens.domains/learn/ccip-read), for example:
 - [Basenames](https://www.base.org/names) from coinbase.com ([source](https://github.com/base-org/basenames))
