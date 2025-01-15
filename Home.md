@@ -1,1 +1,1 @@
-Welcome to the ens-multichain-indexer wiki!
+Welcome to the ENSNode wiki! Please check the pages in the navigation menu.
